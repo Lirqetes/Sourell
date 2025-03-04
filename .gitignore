@@ -1,0 +1,5 @@
+# dotnet cache
+src/bin/
+src/obj/
+
+.vscode/
